@@ -9,14 +9,14 @@
 
 ```shell
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-```
+
 Import-Module ADDSDeployment
-```
+
 Install-ADDSForest
 ```
 Added a new domain name "ASDF.com"
 
-```
+```shell
 Get-NetIPAddress
 ```
 
@@ -24,5 +24,6 @@ Get-NetIPAddress
 
 
 
-```
+```shell
 Add-Computer -DomainName ASDF.com -Credential ASDF\Administrator -Force -Restart
+```

@@ -9,7 +9,8 @@
 ```shell
     Set-SConfig -AutoLaunch $false
 ```
-    - Installed VMWare Tools
+   
+- Installed VMWare Tools
 
 
 2. Installed Windows 11 as a virtual machine in VMWare Workstation
