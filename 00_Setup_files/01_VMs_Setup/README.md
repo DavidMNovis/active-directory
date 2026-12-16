@@ -29,3 +29,23 @@
     - "ASDF" (Domain name) Managerial Client
         - Managerial client is planned to be the remote powershell session Administrator for the domain controller
     - "ASDF WS-1" which is just a functioning workstation to play around with in the domain.
+4. Using ASDF WS-1, we change the DNS settings on this VM as well.
+    - Using the same commands as in 02_DC_Setup's README as well.
+
+```shell
+Get-NetIPAddress
+```
+
+```shell
+Get-DNSClientServerAddress
+```
+
+```shell
+Set-DNSClientServerAddress -InterfaceIndex (Your Domain Controller's interface index) -ServerAddresses (Domain controller's IP address)
+```
+
+Then, just like the managerial client, this command joins the workstation to the existing domain after the DNS server changes.
+
+```shell
+Add-Computer -DomainName ASDF.com -Credential ASDF\Administrator -Force -Restart
+```
