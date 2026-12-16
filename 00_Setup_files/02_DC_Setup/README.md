@@ -6,15 +6,19 @@
     - Change the DNS server to our own IP address
 
 2. Install the Active Directory Windows Feature
-
+    
 ```shell
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+- Added a new domain name "ASDF.com"
 
+```shell
 Import-Module ADDSDeployment
-
+```
+```shell
 Install-ADDSForest
 ```
-Added a new domain name "ASDF.com"
+
 
 ```shell
 Get-NetIPAddress

@@ -5,15 +5,12 @@
 
 ```shell
 Set-Item wsman:\localhost\Client\TrustedHosts -value (Your Domain Controller's IP)
-
-
 ```
+
 ```shell
-
 New-PSSession -ComputerName (Your Domain Controller's IP) -Credential (Get-Credential)
-
-
 ```
+
 ```shell
 Enter-PSSession (Your Domain Controller's IP) -Credential (Get-Credential)
 ```
