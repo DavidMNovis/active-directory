@@ -23,6 +23,18 @@ Install-ADDSForest
 ```shell
 Get-NetIPAddress
 ```
+The DNS server changes automatically to a loop address, I changed it to a "preferred DNS server" which was the domain controller's static IP address we changed earlier.
+
+```shell
+Set-DNSClientServerAddress -InterfaceIndex (Your interface index) -ServerAddresses (Your domain controller's IP)
+``` 
+Getting your DNS Address
+
+```shell
+Get-DNSClientServerAddress
+```
+
+This will give you both the interface index and show you your NIC's server address.
 
 # Joining the Workstation to the domain
 
