@@ -2,9 +2,9 @@
  - Edited TrustedHosts
 ```shell
 Set-Item wsman:\localhost\Client\TrustedHosts -value (Your Domain Controller's IP)
-
+```
 New-PSSession -ComputerName (Your Domain Controller's IP) -Credential (Get-Credential)
-
+```
 Enter-PSSession (Your Domain Controller's IP) -Credential (Get-Credential)
 ```
 2. Used SConfig to change to static IP address for Domain Controller, verified gateway is by default a .2 gateway

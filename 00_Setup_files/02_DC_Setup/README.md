@@ -9,9 +9,9 @@
 
 ```shell
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-
+```
 Import-Module ADDSDeployment
-
+```
 Install-ADDSForest
 ```
 Added a new domain name "ASDF.com"
